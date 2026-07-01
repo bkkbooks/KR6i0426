@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6i0426/T/v1
+canonical_location: https://kanripo.org/bkk/KR6i0426/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說罵意經
+  identifiers:
+    krp: KR6i0426
+    cbeta: T17n0732
+    cbeta_old_id: T17n0732
+    authorityid: CA0002163
+    json_key: T0732
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T17/T17n0732.xml
+    old_id: T17n0732
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0426_000-T.yaml, hash: 'sha256:bb58c1e9e5fad766a82d85d0fb90bf235d82738e4e563b8e08b1cc79260c2f8c'}
+  - {seq: 1, filename: KR6i0426_001-T.yaml, hash: 'sha256:a0ab8f660eef8b4f7f2dde6f632fa9516ded23b5ac0ecd38569fa19fef189f27'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6i0426_000-T.markers.yaml, hash: 'sha256:31ead3da125f415196ef93ce8fb76ded1683cf77f235a37c636783e1bddc0c12'}
+  - {seq: 1, role: markers, filename: assets/KR6i0426_001-T.markers.yaml, hash: 'sha256:3e41e8c70c25c1eab75acbe9fdf9d41d54f03c12c2a9c06c23d7488bb4bb836d'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6i0426_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 6172
+  label: 佛說罵意經
+  type: juan
+  level: 1
+hash: sha256:acfbe8663926fb3665d6a91834f3f50d88066755fbbf5887e46cf3993eb0ca81

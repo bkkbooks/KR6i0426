@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6i0426/v1
 canonical_location: https://kanripo.org/bkk/KR6i0426/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 佛說罵意經
   identifiers:
@@ -34,10 +34,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0426_000.yaml, hash: 'sha256:bb58c1e9e5fad766a82d85d0fb90bf235d82738e4e563b8e08b1cc79260c2f8c'}
-  - {seq: 1, filename: KR6i0426_001.yaml, hash: 'sha256:a0ab8f660eef8b4f7f2dde6f632fa9516ded23b5ac0ecd38569fa19fef189f27'}
+  - {seq: 1, filename: KR6i0426_001.yaml, hash: 'sha256:7b9627f554b2bb5bb580dbf6108d6ad1301097076c033128d8928425f23b1ed8'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6i0426_000.markers.yaml, hash: 'sha256:b14a3141e8a4a22dbc6a4bc593d5215a937409d2e5c481639e007c260ea146bf'}
-  - {seq: 1, role: markers, filename: assets/KR6i0426_001.markers.yaml, hash: 'sha256:04ab58380461f479a2c8f8dbc4a25d558110de978c0edea040d11e61a65d6e57'}
+  - {seq: 1, role: markers, filename: assets/KR6i0426_001.markers.yaml, hash: 'sha256:0042922acb1752120d7728fcb07a2704ee7c6010eb29592a6c4e3ef396be9c9a'}
 table_of_contents:
 - ref:
     seq: 1
@@ -49,4 +49,7 @@ table_of_contents:
   label: 佛說罵意經
   type: juan
   level: 1
-hash: sha256:8751f61b44839b9cb18a9bdd9db9ab4691fa64909efe9d6744d981d7239be398
+hash: sha256:347b34d12f872b6fa8d52d707a9ad0ec399d32dd16b199cd68e9593040ede06d
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
